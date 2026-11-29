@@ -18,7 +18,7 @@ A lightweight, root-based Magisk / KernelSU / APatch module for the **(MediaTek 
 
 - **Device:** Poco X6 Pro (`duchamp`) — MediaTek Dimensity 8300-Ultra
 - **ROMs:** AOSP / LineageOS-based ROMs and HyperOS
-- **Root Managers:** Magisk, KernelSU, APatch (universal module ZIP format)
+- **Root Managers:** Magisk, KernelSU, KernelSU-next, APatch (universal module ZIP format)
 
 ---
 

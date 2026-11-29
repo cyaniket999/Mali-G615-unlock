@@ -1,4 +1,4 @@
-# Mali-G615-unlock.1.0
+# Mali-G615-unlock
 
 A lightweight, root-based Magisk / KernelSU / APatch module for the **(MediaTek Dimensity 8300-Ultra)** that removes the default `601 MHz` thermal ceiling on the **ARM Mali-G615 MC6** GPU while preserving stock `265 MHz` idle power-saving scaling.
 

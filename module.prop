@@ -1,0 +1,6 @@
+id=ARM_Mali-G615_MC6
+name=Mali-G615-unlock(1.4 GHz)
+version=v1.0
+versionCode=1
+author=Aniket
+description=Unlocks Mali-G615 GPU ceiling to 1.4 GHz with a thermal watchdog while keeping 265 MHz idle scaling.

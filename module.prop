@@ -1,6 +1,6 @@
-id=mtk_gpu_unlock
-name=Dimensity 8300 GPU & CPU Unlocker
-version=v3.0
-versionCode=3
+id=Mali-G615
+name=Mali-G615-unlock.3.1
+version=v3.1
+versionCode=3.1
 author=Aniket
-description=Unlocks MediaTek gpufreqv2 THERMAL_AP ceiling (1400 MHz) and CPU max frequencies.
+description=Unlocks MediaTek gpufreqv2 THERMAL_AP ceiling (1400 MHz).
